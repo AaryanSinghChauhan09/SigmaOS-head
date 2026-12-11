@@ -1,0 +1,23 @@
+[package]
+name = "sigmaos-head"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["SigmaOS Contributors"]
+description = "SigmaOS head — output the first part of files"
+license = "GPL-3.0-or-later"
+publish = false
+
+[lib]
+name = "sigmaos_head"
+path = "src/lib.rs"
+crate-type = ["rlib"]
+
+[[bin]]
+name = "head"
+path = "src/main.rs"
+
+[dependencies]
+
+[dev-dependencies]
+pretty_assertions = "1.4"

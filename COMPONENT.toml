@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-head"
+tier = 2
+stability = "stable"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "head(1)-compatible text counting/output tool"
+upstream = []
+
+[contract]
+provides = ["head"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "head integration tests green"
+next_milestone = "Maintained"
