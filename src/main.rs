@@ -1,5 +1,5 @@
 #![forbid(unsafe_code)]
-use sigmaos_head::{head_file, head_reader, Limit};
+use sigmaos_head::{head_reader, Limit};
 use std::env;
 use std::fs::File;
 use std::io::{self, BufReader, Write};
