@@ -50,7 +50,22 @@ Full documentation <https://www.gnu.org/software/coreutils/head>
 or available locally via: info '(coreutils) head invocation'
 "#,
     );
-    v
+    with_translation_note_bytes(v)
+}
+
+/// emit_ancillary_info translation-bugs note placement.
+fn with_translation_note_bytes(mut out: Vec<u8>) -> Vec<u8> {
+    if !sigmaos_head::lc_messages_is_en() {
+        let marker = b"\nFull documentation";
+        if let Some(i) = out.windows(marker.len()).position(|w| w == marker) {
+            let tail = out.split_off(i + 1);
+            out.extend_from_slice(
+                b"Report any translation bugs to <https://translationproject.org/team/>\n",
+            );
+            out.extend_from_slice(&tail);
+        }
+    }
+    out
 }
 
 fn try_help() -> Vec<u8> {
