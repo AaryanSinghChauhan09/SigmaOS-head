@@ -284,13 +284,13 @@ fn run_getopt(st: &mut State, args: &[OsString], posix: bool) {
                 .collect();
             if matches.is_empty() {
                 let mut m = b"unrecognized option '--".to_vec();
-                m.extend_from_slice(name);
+                m.extend_from_slice(body);
                 m.push(b'\'');
                 usage_fail(Some(&m));
             }
             if matches.len() > 1 {
                 let mut m = b"option '--".to_vec();
-                m.extend_from_slice(name);
+                m.extend_from_slice(body);
                 m.extend_from_slice(b"' is ambiguous; possibilities:");
                 for mm in &matches {
                     m.extend_from_slice(b" '--");
