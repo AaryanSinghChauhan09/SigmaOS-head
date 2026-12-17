@@ -24,3 +24,7 @@ cargo fmt --check
 ## Component notes
 
 - head(1)-compatible text counting/output tool
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-head-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
