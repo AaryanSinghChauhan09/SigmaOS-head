@@ -1,6 +1,6 @@
 ---
 name: sigmaos-head-maintenance
-description: Maintain SigmaOS-head (system): head(1)-compatible text counting/output tool
+description: "Maintain SigmaOS-head (system): head(1)-compatible text counting/output tool"
 ---
 
 # SigmaOS-head Maintenance & Parity Skill
