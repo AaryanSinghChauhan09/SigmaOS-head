@@ -4,7 +4,7 @@ head(1)-compatible text counting/output tool
 
 ## Overview
 
-`SigmaOS-head` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-head` — head(1)-compatible text counting/output tool. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
