@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  head
+- Provides:  `head`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
