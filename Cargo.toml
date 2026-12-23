@@ -6,6 +6,7 @@ rust-version = "1.75"
 authors = ["SigmaOS Contributors"]
 description = "head(1)-compatible text counting/output tool"
 license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-head"
 publish = false
 
 [lib]
